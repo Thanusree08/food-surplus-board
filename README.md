@@ -1,2 +1,2 @@
-# food-surplus-board
-A simple board to post and claim surplus food with pickup deadlines. Built with HTML, CSS and JavaScript.
+# Weather-App
+Weather app with city search and 7-day forecast, built with HTML, CSS, JavaScript and Open-Meteo

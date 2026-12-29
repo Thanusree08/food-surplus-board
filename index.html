@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Weather</h1>
+  <form id="search">
+    <input id="city" type="search" placeholder="City name" aria-label="City name" required minlength="2">
+    <button>Search</button>
+    <button id="locate" type="button">Use my location</button>
+    <button id="unit" type="button">Show °F</button>
+  </form>
+  <div id="matches" class="chips"></div>
+  <div id="recent" class="chips"></div>
+  <p id="status" role="status"></p>
+
+  <main id="weather" hidden>
+    <section id="current">
+      <h2 id="place"></h2>
+      <p id="temp"></p>
+      <p id="condition"></p>
+      <p id="details"></p>
+    </section>
+    <h2>Next 24 hours</h2>
+    <div id="hourly"></div>
+    <h2>7-day forecast</h2>
+    <ul id="daily"></ul>
+  </main>
+
+  <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

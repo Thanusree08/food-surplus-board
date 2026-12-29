@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; margin: auto; max-width: 720px; min-height: 100vh; padding: 20px 16px; background: #0f2a43; color: #f2f7fb; }
+form, .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+input, button { font: inherit; padding: 10px 14px; border-radius: 8px; border: 1px solid #5b83a6; }
+input { flex: 1; min-width: 180px; }
+button { background: #1d4e76; color: #fff; cursor: pointer; }
+:focus-visible { outline: 3px solid #ffd166; }
+#current { background: linear-gradient(160deg, #1f6fa8, #17476f); border-radius: 18px; padding: 24px; }
+#current h2, #current p { margin: 4px 0; }
+#temp { font-size: clamp(3.5rem, 16vw, 6rem); font-weight: 700; color: #ffd166; }
+#condition { font-size: 1.4rem; }
+#hourly { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 8px; }
+#hourly div { flex: 0 0 82px; text-align: center; background: #17476f; border-radius: 10px; padding: 10px 4px; white-space: pre-line; }
+ul { list-style: none; padding: 0; }
+li { display: grid; grid-template-columns: 1fr 1.5fr auto; gap: 8px; padding: 12px 0; border-bottom: 1px solid #2d5375; }
+a { color: #ffd166; }
+footer { margin-top: 24px; font-size: .85rem; }
